@@ -1,59 +1,140 @@
-# Instagram Login Clone
+<a id="readme-top"></a>
 
-Recriação de uma interface de autenticação inspirada no Instagram, desenvolvida para praticar formulários, duas colunas e responsividade.
-
-<a href="./docs/media/preview.png">
-  <img src="./docs/media/preview.png" alt="Pré-visualização do Instagram Login Clone" width="900" />
-</a>
-
----
-
-## Funcionalidades
-
-- Página de início de sessão.
-- Página de criação de conta.
-- Layout responsivo com chamadas para as lojas de aplicações.
-
----
-
-## O que aprofundei
-
-- Estruturação de formulários de autenticação com campos, ações e navegação entre páginas.
-- Criação de um layout em duas colunas e gestão de imagens e outros assets.
-- Aplicação de media queries para adaptar a interface a dispositivos móveis.
-
----
-
-## Tecnologias
-
+<!-- PROJECT HEADER -->
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3" />
+  <h1 align="center">Instagram Login Clone</h1>
+  <p align="center">
+    A responsive login and sign-up interface inspired by Instagram, built with HTML and CSS.
+    <br />
+    <br />
+    <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/belarminooO/instagram-login-clone/issues">Report Bug</a>
+    &middot;
+    <a href="https://github.com/belarminooO/instagram-login-clone/issues">Request Feature</a>
+  </p>
 </div>
 
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">About The Project</a>
+      <ul>
+        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#features">Features</a></li>
+      </ul>
+    </li>
+    <li><a href="#lessons-learned">Lessons Learned</a></li>
+    <li><a href="#getting-started">Getting Started</a></li>
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
+
 ---
 
-## Como executar
+<!-- ABOUT THE PROJECT -->
+## About The Project
 
-Abra `index.html` no navegador. Para aceder diretamente ao registo, abra `signup.html`.
+<div align="center">
+  <a href="./docs/media/preview.png">
+    <img src="./docs/media/preview.png" alt="Instagram Login Clone preview" width="900" />
+  </a>
+</div>
+
+**Instagram Login Clone** recreates the Instagram authentication pages.
+
+The goal was to practice forms, two-column layouts and responsive design. The interface is written in Portuguese.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Built With
+
+* [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Features
+
+* **Login Page**: Two-column layout with an illustration and the login form.
+* **Sign-Up Page**: Separate page with the account creation form.
+* **App Store Links**: Visual buttons for the mobile app stores.
+* **Responsive Layout**: Hides the illustration and adjusts the form on smaller screens.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ---
 
-## Nota
+<!-- LESSONS LEARNED -->
+## Lessons Learned
 
-É uma interface de estudo: os formulários não enviam credenciais nem ligam a qualquer serviço.
+* **Form Structure**: Creating authentication forms and linking both pages.
+* **Two-Column Layout**: Balancing visual content and a form side by side.
+* **Media Queries**: Simplifying the interface for mobile devices.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ---
 
-## Contactos
+<!-- GETTING STARTED -->
+## Getting Started
 
-<a href="https://www.linkedin.com/in/belarmino-sacate-1b830037b/">
-  <img align="center" alt="LinkedIn" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" />
-  LinkedIn Profile
-</a>
-<br>
-<br>
-<a href="mailto:belarmino.s.bs@gmail.com">
-  <img align="center" alt="Gmail" width="24px" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" />
-  belarmino.s.bs@gmail.com
-</a>
+### Prerequisites
+
+* Any modern web browser. There are no dependencies to install.
+
+### Installation & Running Locally
+
+1. **Clone the repository**:
+   ```sh
+   git clone https://github.com/belarminooO/instagram-login-clone.git
+   ```
+
+2. **Navigate to the project directory**:
+   ```sh
+   cd instagram-login-clone
+   ```
+
+3. **Open the project**: open `index.html` in your browser.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- USAGE -->
+## Usage
+
+1. Open `index.html` to see the login page.
+2. Click **Cadastre-se** to go to the sign-up page.
+3. Resize the window to see the responsive layout.
+
+> [!NOTE]
+> Study project with no official affiliation with Instagram. The forms do not send or store any data.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- CONTACT -->
+## Contact
+
+Belarmino Sacate - [LinkedIn Profile](https://www.linkedin.com/in/belarmino-sacate-1b830037b/) - [GitHub Profile](https://github.com/belarminooO)
+
+Project Link: [https://github.com/belarminooO/instagram-login-clone](https://github.com/belarminooO/instagram-login-clone)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* **Sujeito Programador** - For the [FullStack PRO](https://sujeitoprogramador.com/fullstackpro/) course, which guided this stage of my learning.
+* **Instagram** - For the original interface that inspired this exercise.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
