@@ -50,9 +50,6 @@ The goal was to practise forms, two-column layouts and responsive design by foll
   <a href="./docs/media/demo.mp4"><strong>Watch the video demo »</strong></a>
 </div>
 
-> [!NOTE]
-> This is a study project with no connection with Instagram. The forms are only visual: no data is sent or stored.
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Built With
@@ -130,9 +127,6 @@ The goal was to practise forms, two-column layouts and responsive design by foll
 1. Open `index.html` to see the login page.
 2. Click **Cadastre-se** to go to the sign-up page.
 3. Resize the window to see the responsive layout.
-
-> [!NOTE]
-> Study project with no official affiliation with Instagram. The forms do not send or store any data.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
