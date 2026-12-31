@@ -40,15 +40,18 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+**Instagram Login Clone** recreates the Instagram authentication pages: the login, with the well-known phones on the side, and the account creation.
+
+The goal was to practise forms, two-column layouts and responsive design by following an existing interface in detail: spacing, borders, colours and proportions. On small screens the illustration disappears and the form uses the available space, as in the original. The interface is written in Portuguese.
+
 <div align="center">
-  <a href="./docs/media/preview.png">
-    <img src="./docs/media/preview.png" alt="Instagram Login Clone preview" width="900" />
-  </a>
+  <a href="./docs/media/demo.mp4"><img src="./docs/media/demo.webp" alt="Instagram Login Clone" width="800"></a>
+  <br>
+  <a href="./docs/media/demo.mp4"><strong>Watch the video demo »</strong></a>
 </div>
 
-**Instagram Login Clone** recreates the Instagram authentication pages.
-
-The goal was to practice forms, two-column layouts and responsive design. The interface is written in Portuguese.
+> [!NOTE]
+> This is a study project with no connection with Instagram. The forms are only visual: no data is sent or stored.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -65,6 +68,21 @@ The goal was to practice forms, two-column layouts and responsive design. The in
 * **Sign-Up Page**: Separate page with the account creation form.
 * **App Store Links**: Visual buttons for the mobile app stores.
 * **Responsive Layout**: Hides the illustration and adjusts the form on smaller screens.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="./docs/media/preview.png" alt="Login" width="390"><br><em>Login</em></td>
+      <td align="center"><img src="./docs/media/sign-up.png" alt="Account creation" width="390"><br><em>Account creation</em></td>
+    </tr>
+  </table>
+</div>
+
+<div align="center">
+  <img src="./docs/media/mobile.png" alt="On a phone" width="260">
+  <br>
+  <em>On a phone</em>
+</div>
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
